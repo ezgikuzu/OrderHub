@@ -1,0 +1,6 @@
+{
+  "name": "OrderHub",
+  "description": "A complete, beautifully polished business suite for tracking orders, managing customers, quotations, payments, and deliveries in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
