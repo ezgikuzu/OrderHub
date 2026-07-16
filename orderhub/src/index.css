@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Custom Indigo shades */
+  --color-indigo-650: #4f46e5;
+  --color-indigo-655: #4338ca;
+  --color-indigo-755: #3730a3;
+
+  /* Custom Emerald shades */
+  --color-emerald-605: #10b981;
+  --color-emerald-650: #059669;
+
+  /* Custom Rose shades */
+  --color-rose-650: #e11d48;
+  --color-rose-655: #be123c;
+
+  /* Custom Blue shades */
+  --color-blue-550: #3b82f6;
+  --color-blue-650: #2563eb;
+
+  /* Custom Slate colors */
+  --color-slate-105: #f8fafc;
+  --color-slate-150: #f1f5f9;
+  --color-slate-250: #e2e8f0;
+  --color-slate-255: #e2e8f0;
+  --color-slate-350: #cbd5e1;
+  --color-slate-355: #cbd5e1;
+  --color-slate-405: #94a3b8;
+  --color-slate-450: #94a3b8;
+  --color-slate-455: #7e8e9f;
+  --color-slate-550: #64748b;
+  --color-slate-650: #475569;
+  --color-slate-655: #3b4856;
+  --color-slate-750: #2a3547;
+  --color-slate-850: #162032;
+  --color-slate-855: #0f1825;
+  --color-slate-905: #0b111e;
+  --color-slate-950: #020617;
+  --color-slate-955: #090d16;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f7f9fb;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.dark body {
+  background-color: #090d16;
+}
+
+/* Custom scrollbar utils */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Material symbols vertical alignment and base */
+.material-symbols-outlined {
+  vertical-align: middle;
+}
+
+/* Custom shadow utility classes */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid #e2e8f0;
+}
